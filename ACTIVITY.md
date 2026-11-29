@@ -835,3 +835,4 @@ Continuous telemetry stream.
 2026-11-29T09:17:37+07:00 - perf(cache): prune stale memory segments
 2026-11-29T09:21:27+07:00 - style(fmt): harmonize whitespace across records
 2026-11-29T09:26:35+07:00 - fix(retry): implement exponential backoff jitter
+2026-11-29T18:58:12+07:00 - perf(query): index frequent lookup keys
