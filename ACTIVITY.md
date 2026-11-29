@@ -850,3 +850,4 @@ Continuous telemetry stream.
 2026-11-29T21:12:36+07:00 - feat(metrics): track p99 latency histograms
 2026-11-29T21:17:59+07:00 - perf(query): index frequent lookup keys
 2026-11-29T21:27:39+07:00 - ci(workflow): validate scheduled runner pulse
+2026-11-29T21:35:58+07:00 - fix(worker): prevent race condition during teardown
