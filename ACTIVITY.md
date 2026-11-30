@@ -856,3 +856,4 @@ Continuous telemetry stream.
 2026-11-30T08:31:03+07:00 - perf(cache): prune stale memory segments
 2026-11-30T08:46:25+07:00 - feat(logger): introduce structured json telemetry
 2026-11-30T08:47:28+07:00 - fix(sync): resolve edge race condition during state push
+2026-11-30T08:47:42+07:00 - fix(worker): prevent race condition during teardown
