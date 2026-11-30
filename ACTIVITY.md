@@ -852,3 +852,4 @@ Continuous telemetry stream.
 2026-11-29T21:27:39+07:00 - ci(workflow): validate scheduled runner pulse
 2026-11-29T21:35:58+07:00 - fix(worker): prevent race condition during teardown
 2026-11-29T21:36:37+07:00 - test(coverage): verify cron heartbeat assertion
+2026-11-30T08:30:29+07:00 - feat(config): support dynamic environment variable overrides
