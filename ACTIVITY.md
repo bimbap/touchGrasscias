@@ -863,3 +863,4 @@ Continuous telemetry stream.
 2026-11-30T09:08:57+07:00 - feat(config): support dynamic environment variable overrides
 2026-11-30T09:09:38+07:00 - chore(deps): refresh internal module hashes
 2026-11-30T09:14:45+07:00 - style(linter): resolve remaining static analysis hints
+2026-11-30T09:23:40+07:00 - refactor(stream): decouple async buffer pipeline
