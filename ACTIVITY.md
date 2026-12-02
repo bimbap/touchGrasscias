@@ -884,3 +884,4 @@ Continuous telemetry stream.
 2026-12-02T09:04:17+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-02T09:05:25+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-02T09:07:32+07:00 - feat(metrics): track p99 latency histograms
+2026-12-02T09:08:56+07:00 - perf(io): batch asynchronous filesystem writes
