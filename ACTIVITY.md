@@ -883,3 +883,4 @@ Continuous telemetry stream.
 2026-12-02T08:59:59+07:00 - docs(activity): update continuous deployment log
 2026-12-02T09:04:17+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-02T09:05:25+07:00 - feat(engine): optimize telemetry heartbeat loop
+2026-12-02T09:07:32+07:00 - feat(metrics): track p99 latency histograms
