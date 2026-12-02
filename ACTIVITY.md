@@ -889,3 +889,4 @@ Continuous telemetry stream.
 2026-12-02T09:14:07+07:00 - chore(release): bump internal patch milestone version
 2026-12-02T09:17:13+07:00 - chore(release): bump internal patch milestone version
 2026-12-02T09:19:27+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-02T09:24:52+07:00 - feat(engine): optimize telemetry heartbeat loop
