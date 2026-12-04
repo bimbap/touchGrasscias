@@ -911,3 +911,4 @@ Continuous telemetry stream.
 2026-12-04T09:56:11+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-04T10:17:28+07:00 - chore(release): bump internal patch milestone version
 2026-12-04T10:27:15+07:00 - fix(worker): prevent race condition during teardown
+2026-12-04T10:37:19+07:00 - refactor(stream): decouple async buffer pipeline
