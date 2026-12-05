@@ -947,3 +947,4 @@ Continuous telemetry stream.
 2026-12-05T20:24:44+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-05T20:34:10+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-05T20:47:27+07:00 - style(linter): resolve remaining static analysis hints
+2026-12-05T20:56:08+07:00 - fix(worker): prevent race condition during teardown
