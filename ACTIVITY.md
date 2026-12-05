@@ -938,3 +938,4 @@ Continuous telemetry stream.
 2026-12-05T19:34:07+07:00 - fix(worker): prevent race condition during teardown
 2026-12-05T19:45:02+07:00 - fix(worker): prevent race condition during teardown
 2026-12-05T19:50:20+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-05T19:59:13+07:00 - test(coverage): verify cron heartbeat assertion
