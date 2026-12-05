@@ -936,3 +936,4 @@ Continuous telemetry stream.
 2026-12-05T19:27:44+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-05T19:27:53+07:00 - refactor(auth): simplify session token verification
 2026-12-05T19:34:07+07:00 - fix(worker): prevent race condition during teardown
+2026-12-05T19:45:02+07:00 - fix(worker): prevent race condition during teardown
