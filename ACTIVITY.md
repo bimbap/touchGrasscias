@@ -918,3 +918,4 @@ Continuous telemetry stream.
 2026-12-05T08:41:03+07:00 - chore(deps): refresh internal module hashes
 2026-12-05T08:47:16+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-05T08:52:49+07:00 - fix(worker): prevent race condition during teardown
+2026-12-05T08:53:59+07:00 - feat(metrics): track p99 latency histograms
