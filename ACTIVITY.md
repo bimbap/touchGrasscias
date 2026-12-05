@@ -952,3 +952,4 @@ Continuous telemetry stream.
 2026-12-05T21:01:00+07:00 - style(fmt): harmonize whitespace across records
 2026-12-05T21:01:49+07:00 - chore(release): bump internal patch milestone version
 2026-12-05T21:28:58+07:00 - feat(config): support dynamic environment variable overrides
+2026-12-05T21:32:10+07:00 - feat(engine): optimize telemetry heartbeat loop
