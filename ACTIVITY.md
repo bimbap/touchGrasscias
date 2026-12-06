@@ -977,3 +977,4 @@ Continuous telemetry stream.
 2026-12-06T19:12:21+07:00 - fix(worker): prevent race condition during teardown
 2026-12-06T19:13:45+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-06T19:15:46+07:00 - feat(config): support dynamic environment variable overrides
+2026-12-06T19:16:15+07:00 - feat(config): support dynamic environment variable overrides
