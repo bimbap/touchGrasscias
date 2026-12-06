@@ -972,3 +972,4 @@ Continuous telemetry stream.
 2026-12-06T18:45:33+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-06T18:53:09+07:00 - perf(query): index frequent lookup keys
 2026-12-06T18:54:03+07:00 - style(fmt): harmonize whitespace across records
+2026-12-06T19:09:47+07:00 - perf(io): batch asynchronous filesystem writes
