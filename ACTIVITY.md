@@ -966,3 +966,4 @@ Continuous telemetry stream.
 2026-12-06T09:07:02+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-06T09:11:20+07:00 - perf(io): batch asynchronous filesystem writes
 2026-12-06T09:11:22+07:00 - feat(engine): optimize telemetry heartbeat loop
+2026-12-06T09:18:02+07:00 - fix(retry): implement exponential backoff jitter
