@@ -969,3 +969,4 @@ Continuous telemetry stream.
 2026-12-06T09:18:02+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-06T09:22:00+07:00 - perf(io): batch asynchronous filesystem writes
 2026-12-06T09:29:11+07:00 - feat(config): support dynamic environment variable overrides
+2026-12-06T18:45:33+07:00 - feat(engine): optimize telemetry heartbeat loop
