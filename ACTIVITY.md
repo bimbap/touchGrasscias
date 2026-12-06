@@ -978,3 +978,4 @@ Continuous telemetry stream.
 2026-12-06T19:13:45+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-06T19:15:46+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-06T19:16:15+07:00 - feat(config): support dynamic environment variable overrides
+2026-12-06T19:19:16+07:00 - style(linter): resolve remaining static analysis hints
