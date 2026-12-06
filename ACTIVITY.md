@@ -984,3 +984,4 @@ Continuous telemetry stream.
 2026-12-06T20:05:51+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-06T20:12:07+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-06T20:12:51+07:00 - style(fmt): harmonize whitespace across records
+2026-12-06T20:14:52+07:00 - fix(sync): resolve edge race condition during state push
