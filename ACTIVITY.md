@@ -992,3 +992,4 @@ Continuous telemetry stream.
 2026-12-06T20:48:12+07:00 - feat(metrics): track p99 latency histograms
 2026-12-06T20:53:33+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-06T21:17:01+07:00 - feat(metrics): track p99 latency histograms
+2026-12-06T21:26:29+07:00 - refactor(stream): decouple async buffer pipeline
