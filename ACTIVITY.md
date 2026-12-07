@@ -1005,3 +1005,4 @@ Continuous telemetry stream.
 2026-12-07T09:01:37+07:00 - fix(worker): prevent race condition during teardown
 2026-12-07T09:07:51+07:00 - perf(cache): prune stale memory segments
 2026-12-07T09:13:21+07:00 - perf(cache): prune stale memory segments
+2026-12-07T09:23:41+07:00 - fix(worker): prevent race condition during teardown
