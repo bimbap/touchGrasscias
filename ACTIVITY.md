@@ -1000,3 +1000,4 @@ Continuous telemetry stream.
 2026-12-07T08:52:59+07:00 - docs(activity): update continuous deployment log
 2026-12-07T08:54:37+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-07T08:59:44+07:00 - feat(logger): introduce structured json telemetry
+2026-12-07T09:00:06+07:00 - feat(config): support dynamic environment variable overrides
