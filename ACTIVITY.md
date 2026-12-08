@@ -1029,3 +1029,4 @@ Continuous telemetry stream.
 2026-12-08T19:25:51+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-08T19:40:33+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-08T19:45:49+07:00 - fix(sync): resolve edge race condition during state push
+2026-12-08T19:46:49+07:00 - refactor(auth): simplify session token verification
