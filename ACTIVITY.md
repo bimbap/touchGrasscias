@@ -1045,3 +1045,4 @@ Continuous telemetry stream.
 2026-12-08T21:28:20+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-08T21:38:43+07:00 - style(fmt): harmonize whitespace across records
 2026-12-08T21:57:47+07:00 - perf(cache): prune stale memory segments
+2026-12-08T22:10:36+07:00 - test(coverage): verify cron heartbeat assertion
