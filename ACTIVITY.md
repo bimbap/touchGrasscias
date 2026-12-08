@@ -1027,3 +1027,4 @@ Continuous telemetry stream.
 2026-12-08T18:45:12+07:00 - feat(metrics): track p99 latency histograms
 2026-12-08T19:17:34+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-08T19:25:51+07:00 - ci(workflow): validate scheduled runner pulse
+2026-12-08T19:40:33+07:00 - feat(engine): optimize telemetry heartbeat loop
