@@ -1008,3 +1008,4 @@ Continuous telemetry stream.
 2026-12-07T09:23:41+07:00 - fix(worker): prevent race condition during teardown
 2026-12-08T08:30:06+07:00 - fix(sync): resolve edge race condition during state push
 2026-12-08T08:30:11+07:00 - feat(metrics): track p99 latency histograms
+2026-12-08T08:31:15+07:00 - feat(engine): optimize telemetry heartbeat loop
