@@ -1013,3 +1013,4 @@ Continuous telemetry stream.
 2026-12-08T08:33:31+07:00 - docs(activity): update continuous deployment log
 2026-12-08T08:42:31+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-08T08:46:53+07:00 - fix(worker): prevent race condition during teardown
+2026-12-08T08:49:43+07:00 - perf(query): index frequent lookup keys
