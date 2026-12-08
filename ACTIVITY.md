@@ -1047,3 +1047,4 @@ Continuous telemetry stream.
 2026-12-08T21:57:47+07:00 - perf(cache): prune stale memory segments
 2026-12-08T22:10:36+07:00 - test(coverage): verify cron heartbeat assertion
 2026-12-08T22:15:22+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-08T22:16:22+07:00 - fix(worker): prevent race condition during teardown
