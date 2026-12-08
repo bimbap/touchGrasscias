@@ -1052,3 +1052,4 @@ Continuous telemetry stream.
 2026-12-08T22:43:35+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-08T22:45:28+07:00 - feat(metrics): track p99 latency histograms
 2026-12-08T23:01:04+07:00 - feat(metrics): track p99 latency histograms
+2026-12-08T23:04:14+07:00 - perf(query): index frequent lookup keys
