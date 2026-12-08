@@ -1034,3 +1034,4 @@ Continuous telemetry stream.
 2026-12-08T20:05:03+07:00 - chore(deps): refresh internal module hashes
 2026-12-08T20:12:21+07:00 - perf(query): index frequent lookup keys
 2026-12-08T20:28:00+07:00 - test(coverage): verify cron heartbeat assertion
+2026-12-08T20:29:18+07:00 - refactor(stream): decouple async buffer pipeline
