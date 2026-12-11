@@ -1070,3 +1070,4 @@ Continuous telemetry stream.
 2026-12-11T08:58:18+07:00 - fix(sync): resolve edge race condition during state push
 2026-12-11T09:02:12+07:00 - refactor(auth): simplify session token verification
 2026-12-11T09:02:59+07:00 - style(linter): resolve remaining static analysis hints
+2026-12-11T09:04:50+07:00 - fix(worker): prevent race condition during teardown
