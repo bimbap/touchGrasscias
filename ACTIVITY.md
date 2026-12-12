@@ -1076,3 +1076,4 @@ Continuous telemetry stream.
 2026-12-12T08:36:30+07:00 - feat(metrics): track p99 latency histograms
 2026-12-12T08:48:49+07:00 - test(coverage): verify cron heartbeat assertion
 2026-12-12T08:50:31+07:00 - fix(sync): resolve edge race condition during state push
+2026-12-12T08:54:03+07:00 - perf(query): index frequent lookup keys
