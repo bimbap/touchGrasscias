@@ -1073,3 +1073,4 @@ Continuous telemetry stream.
 2026-12-11T09:04:50+07:00 - fix(worker): prevent race condition during teardown
 2026-12-11T09:06:22+07:00 - chore(deps): refresh internal module hashes
 2026-12-11T09:10:14+07:00 - refactor(stream): decouple async buffer pipeline
+2026-12-12T08:36:30+07:00 - feat(metrics): track p99 latency histograms
