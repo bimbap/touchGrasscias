@@ -1084,3 +1084,4 @@ Continuous telemetry stream.
 2026-12-12T09:04:04+07:00 - feat(metrics): track p99 latency histograms
 2026-12-12T09:04:33+07:00 - perf(io): batch asynchronous filesystem writes
 2026-12-12T09:05:51+07:00 - fix(sync): resolve edge race condition during state push
+2026-12-12T09:09:23+07:00 - fix(worker): prevent race condition during teardown
