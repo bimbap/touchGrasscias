@@ -1101,3 +1101,4 @@ Continuous telemetry stream.
 2026-12-13T09:18:20+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-13T09:28:53+07:00 - style(fmt): harmonize whitespace across records
 2026-12-13T09:29:21+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-14T08:30:00+07:00 - refactor(stream): decouple async buffer pipeline
