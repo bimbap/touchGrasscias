@@ -1112,3 +1112,4 @@ Continuous telemetry stream.
 2026-12-15T08:46:41+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-15T08:47:31+07:00 - perf(cache): prune stale memory segments
 2026-12-15T09:11:29+07:00 - fix(sync): resolve edge race condition during state push
+2026-12-15T09:11:41+07:00 - feat(logger): introduce structured json telemetry
