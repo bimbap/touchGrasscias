@@ -1115,3 +1115,4 @@ Continuous telemetry stream.
 2026-12-15T09:11:41+07:00 - feat(logger): introduce structured json telemetry
 2026-12-15T09:12:40+07:00 - feat(metrics): track p99 latency histograms
 2026-12-16T08:51:56+07:00 - style(fmt): harmonize whitespace across records
+2026-12-16T09:02:48+07:00 - feat(engine): optimize telemetry heartbeat loop
