@@ -1124,3 +1124,4 @@ Continuous telemetry stream.
 2026-12-16T20:46:42+07:00 - chore(release): bump internal patch milestone version
 2026-12-16T20:47:10+07:00 - docs(activity): update continuous deployment log
 2026-12-16T21:19:14+07:00 - feat(logger): introduce structured json telemetry
+2026-12-16T22:00:28+07:00 - feat(config): support dynamic environment variable overrides
