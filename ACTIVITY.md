@@ -1118,3 +1118,4 @@ Continuous telemetry stream.
 2026-12-16T09:02:48+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-16T09:12:39+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-16T09:22:50+07:00 - feat(config): support dynamic environment variable overrides
+2026-12-16T19:27:45+07:00 - feat(metrics): track p99 latency histograms
