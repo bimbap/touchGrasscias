@@ -1155,3 +1155,4 @@ Continuous telemetry stream.
 2026-12-17T14:58:42+07:00 - perf(query): index frequent lookup keys
 2026-12-17T15:02:12+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-17T15:18:30+07:00 - perf(cache): prune stale memory segments
+2026-12-17T16:18:54+07:00 - feat(metrics): track p99 latency histograms
