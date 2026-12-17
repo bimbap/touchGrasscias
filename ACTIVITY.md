@@ -1136,3 +1136,4 @@ Continuous telemetry stream.
 2026-12-17T09:10:53+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-17T09:11:51+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-17T09:12:54+07:00 - refactor(stream): decouple async buffer pipeline
+2026-12-17T09:15:41+07:00 - fix(retry): implement exponential backoff jitter
