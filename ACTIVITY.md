@@ -1144,3 +1144,4 @@ Continuous telemetry stream.
 2026-12-17T09:28:48+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-17T09:28:56+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-17T09:29:26+07:00 - perf(io): batch asynchronous filesystem writes
+2026-12-17T13:43:54+07:00 - refactor(stream): decouple async buffer pipeline
