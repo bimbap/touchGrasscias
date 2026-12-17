@@ -1133,3 +1133,4 @@ Continuous telemetry stream.
 2026-12-17T08:50:38+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-17T08:54:05+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-17T09:06:36+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-17T09:10:53+07:00 - fix(retry): implement exponential backoff jitter
