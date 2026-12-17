@@ -1157,3 +1157,4 @@ Continuous telemetry stream.
 2026-12-17T15:18:30+07:00 - perf(cache): prune stale memory segments
 2026-12-17T16:18:54+07:00 - feat(metrics): track p99 latency histograms
 2026-12-17T16:19:11+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-17T16:23:19+07:00 - perf(cache): prune stale memory segments
