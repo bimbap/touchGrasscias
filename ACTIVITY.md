@@ -1175,3 +1175,4 @@ Continuous telemetry stream.
 2026-12-18T14:58:45+07:00 - fix(worker): prevent race condition during teardown
 2026-12-18T15:25:34+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-18T15:56:37+07:00 - feat(config): support dynamic environment variable overrides
+2026-12-18T17:02:18+07:00 - refactor(auth): simplify session token verification
