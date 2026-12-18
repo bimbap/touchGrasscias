@@ -1166,3 +1166,4 @@ Continuous telemetry stream.
 2026-12-18T08:35:07+07:00 - test(coverage): verify cron heartbeat assertion
 2026-12-18T08:41:33+07:00 - refactor(auth): simplify session token verification
 2026-12-18T09:01:34+07:00 - test(coverage): verify cron heartbeat assertion
+2026-12-18T09:03:17+07:00 - fix(worker): prevent race condition during teardown
