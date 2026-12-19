@@ -1187,3 +1187,4 @@ Continuous telemetry stream.
 2026-12-19T09:11:46+07:00 - perf(query): index frequent lookup keys
 2026-12-19T09:13:39+07:00 - refactor(auth): simplify session token verification
 2026-12-19T09:14:42+07:00 - chore(release): bump internal patch milestone version
+2026-12-19T09:17:07+07:00 - fix(retry): implement exponential backoff jitter
