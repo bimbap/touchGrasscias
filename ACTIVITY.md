@@ -1217,3 +1217,4 @@ Continuous telemetry stream.
 2026-12-19T20:07:11+07:00 - feat(logger): introduce structured json telemetry
 2026-12-19T20:20:56+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-19T20:27:28+07:00 - style(fmt): harmonize whitespace across records
+2026-12-19T20:30:36+07:00 - feat(engine): optimize telemetry heartbeat loop
