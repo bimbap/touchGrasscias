@@ -1205,3 +1205,4 @@ Continuous telemetry stream.
 2026-12-19T14:48:51+07:00 - chore(release): bump internal patch milestone version
 2026-12-19T14:56:54+07:00 - perf(io): batch asynchronous filesystem writes
 2026-12-19T15:02:19+07:00 - chore(release): bump internal patch milestone version
+2026-12-19T15:30:36+07:00 - refactor(stream): decouple async buffer pipeline
