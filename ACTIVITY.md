@@ -1224,3 +1224,4 @@ Continuous telemetry stream.
 2026-12-19T21:29:00+07:00 - chore(release): bump internal patch milestone version
 2026-12-19T21:29:10+07:00 - perf(query): index frequent lookup keys
 2026-12-19T21:37:32+07:00 - perf(query): index frequent lookup keys
+2026-12-19T21:40:31+07:00 - perf(cache): prune stale memory segments
