@@ -1244,3 +1244,4 @@ Continuous telemetry stream.
 2026-12-20T20:52:09+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-20T21:53:07+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-20T22:26:36+07:00 - fix(worker): prevent race condition during teardown
+2026-12-20T23:03:35+07:00 - ci(workflow): validate scheduled runner pulse
