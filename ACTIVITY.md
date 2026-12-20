@@ -1230,3 +1230,4 @@ Continuous telemetry stream.
 2026-12-20T08:55:39+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-20T08:57:00+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-20T08:59:43+07:00 - perf(query): index frequent lookup keys
+2026-12-20T09:14:20+07:00 - feat(config): support dynamic environment variable overrides
