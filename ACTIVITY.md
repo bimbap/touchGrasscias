@@ -1280,3 +1280,4 @@ Continuous telemetry stream.
 2026-12-22T19:09:31+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-22T19:14:18+07:00 - feat(metrics): track p99 latency histograms
 2026-12-22T19:14:25+07:00 - chore(release): bump internal patch milestone version
+2026-12-22T19:21:11+07:00 - feat(engine): optimize telemetry heartbeat loop
