@@ -1253,3 +1253,4 @@ Continuous telemetry stream.
 2026-12-21T19:45:57+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-21T20:12:09+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-21T20:23:47+07:00 - test(coverage): verify cron heartbeat assertion
+2026-12-22T08:32:02+07:00 - perf(query): index frequent lookup keys
