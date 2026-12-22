@@ -1284,3 +1284,4 @@ Continuous telemetry stream.
 2026-12-22T19:23:33+07:00 - refactor(stream): decouple async buffer pipeline
 2026-12-22T19:28:39+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-22T19:29:19+07:00 - ci(workflow): validate scheduled runner pulse
+2026-12-22T19:38:11+07:00 - feat(metrics): track p99 latency histograms
