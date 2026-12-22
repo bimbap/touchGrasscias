@@ -1275,3 +1275,4 @@ Continuous telemetry stream.
 2026-12-22T18:57:26+07:00 - fix(sync): resolve edge race condition during state push
 2026-12-22T19:00:38+07:00 - feat(logger): introduce structured json telemetry
 2026-12-22T19:01:19+07:00 - feat(metrics): track p99 latency histograms
+2026-12-22T19:02:45+07:00 - fix(worker): prevent race condition during teardown
