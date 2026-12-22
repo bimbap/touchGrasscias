@@ -1263,3 +1263,4 @@ Continuous telemetry stream.
 2026-12-22T09:06:25+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-22T09:07:33+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-22T09:10:06+07:00 - refactor(stream): decouple async buffer pipeline
+2026-12-22T09:16:57+07:00 - feat(config): support dynamic environment variable overrides
