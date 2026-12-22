@@ -1266,3 +1266,4 @@ Continuous telemetry stream.
 2026-12-22T09:16:57+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-22T09:21:17+07:00 - perf(cache): prune stale memory segments
 2026-12-22T18:47:03+07:00 - feat(logger): introduce structured json telemetry
+2026-12-22T18:48:04+07:00 - fix(worker): prevent race condition during teardown
