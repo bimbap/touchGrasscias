@@ -1305,3 +1305,4 @@ Continuous telemetry stream.
 2026-12-23T19:25:02+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-23T19:39:35+07:00 - perf(query): index frequent lookup keys
 2026-12-23T19:43:38+07:00 - perf(query): index frequent lookup keys
+2026-12-23T19:43:55+07:00 - feat(logger): introduce structured json telemetry
