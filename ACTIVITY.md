@@ -1300,3 +1300,4 @@ Continuous telemetry stream.
 2026-12-23T19:04:50+07:00 - chore(deps): refresh internal module hashes
 2026-12-23T19:09:12+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-23T19:14:02+07:00 - feat(logger): introduce structured json telemetry
+2026-12-23T19:16:27+07:00 - feat(config): support dynamic environment variable overrides
