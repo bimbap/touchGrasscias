@@ -1303,3 +1303,4 @@ Continuous telemetry stream.
 2026-12-23T19:16:27+07:00 - feat(config): support dynamic environment variable overrides
 2026-12-23T19:17:20+07:00 - feat(logger): introduce structured json telemetry
 2026-12-23T19:25:02+07:00 - ci(workflow): validate scheduled runner pulse
+2026-12-23T19:39:35+07:00 - perf(query): index frequent lookup keys
