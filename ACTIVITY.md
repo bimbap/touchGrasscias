@@ -1306,3 +1306,4 @@ Continuous telemetry stream.
 2026-12-23T19:39:35+07:00 - perf(query): index frequent lookup keys
 2026-12-23T19:43:38+07:00 - perf(query): index frequent lookup keys
 2026-12-23T19:43:55+07:00 - feat(logger): introduce structured json telemetry
+2026-12-24T08:30:42+07:00 - feat(metrics): track p99 latency histograms
