@@ -1334,3 +1334,4 @@ Continuous telemetry stream.
 2026-12-24T19:08:56+07:00 - fix(worker): prevent race condition during teardown
 2026-12-24T19:09:24+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-24T19:17:04+07:00 - perf(cache): prune stale memory segments
+2026-12-24T19:21:27+07:00 - feat(metrics): track p99 latency histograms
