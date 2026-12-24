@@ -1321,3 +1321,4 @@ Continuous telemetry stream.
 2026-12-24T09:16:58+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-24T18:45:47+07:00 - feat(engine): optimize telemetry heartbeat loop
 2026-12-24T18:45:53+07:00 - fix(retry): implement exponential backoff jitter
+2026-12-24T18:48:37+07:00 - feat(metrics): track p99 latency histograms
