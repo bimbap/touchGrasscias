@@ -1311,3 +1311,4 @@ Continuous telemetry stream.
 2026-12-24T08:41:04+07:00 - chore(deps): refresh internal module hashes
 2026-12-24T08:47:48+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-24T08:51:08+07:00 - style(fmt): harmonize whitespace across records
+2026-12-24T08:58:36+07:00 - feat(config): support dynamic environment variable overrides
