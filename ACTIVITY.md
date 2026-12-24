@@ -1327,3 +1327,4 @@ Continuous telemetry stream.
 2026-12-24T18:55:53+07:00 - fix(sync): resolve edge race condition during state push
 2026-12-24T18:56:00+07:00 - style(fmt): harmonize whitespace across records
 2026-12-24T18:57:25+07:00 - ci(workflow): validate scheduled runner pulse
+2026-12-24T18:58:15+07:00 - feat(config): support dynamic environment variable overrides
