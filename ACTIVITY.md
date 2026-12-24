@@ -1315,3 +1315,4 @@ Continuous telemetry stream.
 2026-12-24T09:00:04+07:00 - test(coverage): verify cron heartbeat assertion
 2026-12-24T09:02:16+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-24T09:02:31+07:00 - perf(cache): prune stale memory segments
+2026-12-24T09:03:27+07:00 - fix(retry): implement exponential backoff jitter
