@@ -1352,3 +1352,4 @@ Continuous telemetry stream.
 2026-12-25T09:07:40+07:00 - perf(query): index frequent lookup keys
 2026-12-25T09:09:26+07:00 - chore(deps): refresh internal module hashes
 2026-12-25T09:11:05+07:00 - feat(engine): optimize telemetry heartbeat loop
+2026-12-25T18:45:38+07:00 - fix(retry): implement exponential backoff jitter
