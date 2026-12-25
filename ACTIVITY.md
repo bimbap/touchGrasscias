@@ -1365,3 +1365,4 @@ Continuous telemetry stream.
 2026-12-25T19:28:01+07:00 - chore(release): bump internal patch milestone version
 2026-12-25T19:28:52+07:00 - chore(deps): refresh internal module hashes
 2026-12-25T19:29:49+07:00 - chore(deps): refresh internal module hashes
+2026-12-25T19:33:38+07:00 - feat(metrics): track p99 latency histograms
