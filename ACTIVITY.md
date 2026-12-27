@@ -1382,3 +1382,4 @@ Continuous telemetry stream.
 2026-12-26T14:06:54+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-26T14:52:37+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-26T17:48:23+07:00 - style(linter): resolve remaining static analysis hints
+2026-12-27T08:40:58+07:00 - feat(config): support dynamic environment variable overrides
