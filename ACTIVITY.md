@@ -1390,3 +1390,4 @@ Continuous telemetry stream.
 2026-12-27T14:14:12+07:00 - chore(deps): refresh internal module hashes
 2026-12-27T15:49:54+07:00 - chore(deps): refresh internal module hashes
 2026-12-27T16:30:20+07:00 - chore(deps): refresh internal module hashes
+2026-12-27T17:15:01+07:00 - refactor(stream): decouple async buffer pipeline
