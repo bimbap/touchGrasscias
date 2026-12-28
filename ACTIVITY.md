@@ -1413,3 +1413,4 @@ Continuous telemetry stream.
 2026-12-28T20:37:35+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-28T20:39:58+07:00 - refactor(auth): simplify session token verification
 2026-12-28T21:03:23+07:00 - refactor(stream): decouple async buffer pipeline
+2026-12-28T21:11:19+07:00 - perf(cache): prune stale memory segments
