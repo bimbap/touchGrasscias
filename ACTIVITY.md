@@ -1402,3 +1402,4 @@ Continuous telemetry stream.
 2026-12-28T09:17:53+07:00 - perf(query): index frequent lookup keys
 2026-12-28T09:18:02+07:00 - style(fmt): harmonize whitespace across records
 2026-12-28T18:53:45+07:00 - refactor(auth): simplify session token verification
+2026-12-28T19:15:17+07:00 - feat(config): support dynamic environment variable overrides
