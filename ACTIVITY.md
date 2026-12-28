@@ -1396,3 +1396,4 @@ Continuous telemetry stream.
 2026-12-28T08:38:37+07:00 - feat(logger): introduce structured json telemetry
 2026-12-28T08:50:42+07:00 - ci(workflow): validate scheduled runner pulse
 2026-12-28T08:53:21+07:00 - test(coverage): verify cron heartbeat assertion
+2026-12-28T08:57:47+07:00 - refactor(stream): decouple async buffer pipeline
