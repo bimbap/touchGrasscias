@@ -1408,3 +1408,4 @@ Continuous telemetry stream.
 2026-12-28T20:03:27+07:00 - fix(sync): resolve edge race condition during state push
 2026-12-28T20:03:32+07:00 - feat(logger): introduce structured json telemetry
 2026-12-28T20:13:08+07:00 - feat(logger): introduce structured json telemetry
+2026-12-28T20:19:08+07:00 - feat(engine): optimize telemetry heartbeat loop
