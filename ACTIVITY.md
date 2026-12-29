@@ -1440,3 +1440,4 @@ Continuous telemetry stream.
 2026-12-29T20:02:20+07:00 - test(coverage): verify cron heartbeat assertion
 2026-12-29T20:26:17+07:00 - feat(metrics): track p99 latency histograms
 2026-12-29T20:27:35+07:00 - ci(workflow): validate scheduled runner pulse
+2026-12-29T20:30:38+07:00 - perf(cache): prune stale memory segments
