@@ -1510,3 +1510,4 @@ Continuous telemetry stream.
 2026-12-31T20:31:32+07:00 - chore(deps): refresh internal module hashes
 2026-12-31T20:33:41+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-31T20:38:45+07:00 - style(fmt): harmonize whitespace across records
+2026-12-31T20:40:21+07:00 - perf(query): index frequent lookup keys
