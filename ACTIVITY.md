@@ -1466,3 +1466,4 @@ Continuous telemetry stream.
 2026-12-30T19:34:17+07:00 - chore(deps): refresh internal module hashes
 2026-12-30T19:43:59+07:00 - refactor(auth): simplify session token verification
 2026-12-31T08:32:33+07:00 - fix(worker): prevent race condition during teardown
+2026-12-31T08:33:09+07:00 - fix(worker): prevent race condition during teardown
