@@ -1472,3 +1472,4 @@ Continuous telemetry stream.
 2026-12-31T08:41:20+07:00 - style(fmt): harmonize whitespace across records
 2026-12-31T08:41:28+07:00 - fix(retry): implement exponential backoff jitter
 2026-12-31T08:43:33+07:00 - fix(worker): prevent race condition during teardown
+2026-12-31T08:44:24+07:00 - perf(query): index frequent lookup keys
