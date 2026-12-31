@@ -1476,3 +1476,4 @@ Continuous telemetry stream.
 2026-12-31T08:47:04+07:00 - chore(release): bump internal patch milestone version
 2026-12-31T08:47:44+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-31T08:51:13+07:00 - style(linter): resolve remaining static analysis hints
+2026-12-31T08:52:53+07:00 - feat(config): support dynamic environment variable overrides
