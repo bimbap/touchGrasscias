@@ -1470,3 +1470,4 @@ Continuous telemetry stream.
 2026-12-31T08:33:50+07:00 - style(fmt): harmonize whitespace across records
 2026-12-31T08:39:23+07:00 - style(linter): resolve remaining static analysis hints
 2026-12-31T08:41:20+07:00 - style(fmt): harmonize whitespace across records
+2026-12-31T08:41:28+07:00 - fix(retry): implement exponential backoff jitter
