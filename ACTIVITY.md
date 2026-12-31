@@ -1502,3 +1502,4 @@ Continuous telemetry stream.
 2026-12-31T19:42:10+07:00 - chore(release): bump internal patch milestone version
 2026-12-31T19:53:20+07:00 - feat(metrics): track p99 latency histograms
 2026-12-31T19:54:57+07:00 - perf(io): batch asynchronous filesystem writes
+2026-12-31T20:01:06+07:00 - perf(cache): prune stale memory segments
