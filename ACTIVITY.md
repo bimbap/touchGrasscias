@@ -1519,3 +1519,4 @@ Continuous telemetry stream.
 2027-01-01T08:39:43+07:00 - fix(worker): prevent race condition during teardown
 2027-01-01T08:39:53+07:00 - fix(worker): prevent race condition during teardown
 2027-01-01T08:42:40+07:00 - perf(query): index frequent lookup keys
+2027-01-01T08:47:01+07:00 - refactor(stream): decouple async buffer pipeline
