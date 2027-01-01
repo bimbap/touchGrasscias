@@ -1521,3 +1521,4 @@ Continuous telemetry stream.
 2027-01-01T08:42:40+07:00 - perf(query): index frequent lookup keys
 2027-01-01T08:47:01+07:00 - refactor(stream): decouple async buffer pipeline
 2027-01-01T08:52:45+07:00 - feat(logger): introduce structured json telemetry
+2027-01-01T09:03:47+07:00 - fix(worker): prevent race condition during teardown
