@@ -1517,3 +1517,4 @@ Continuous telemetry stream.
 2027-01-01T08:37:08+07:00 - perf(io): batch asynchronous filesystem writes
 2027-01-01T08:38:51+07:00 - feat(config): support dynamic environment variable overrides
 2027-01-01T08:39:43+07:00 - fix(worker): prevent race condition during teardown
+2027-01-01T08:39:53+07:00 - fix(worker): prevent race condition during teardown
