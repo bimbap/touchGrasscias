@@ -1524,3 +1524,4 @@ Continuous telemetry stream.
 2027-01-01T09:03:47+07:00 - fix(worker): prevent race condition during teardown
 2027-01-01T09:09:59+07:00 - fix(worker): prevent race condition during teardown
 2027-01-01T09:10:49+07:00 - perf(cache): prune stale memory segments
+2027-01-01T09:25:24+07:00 - feat(config): support dynamic environment variable overrides
