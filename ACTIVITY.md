@@ -1553,3 +1553,4 @@ Continuous telemetry stream.
 2027-01-01T20:21:25+07:00 - chore(release): bump internal patch milestone version
 2027-01-01T20:22:18+07:00 - style(linter): resolve remaining static analysis hints
 2027-01-01T20:25:11+07:00 - ci(workflow): validate scheduled runner pulse
+2027-01-01T20:32:52+07:00 - refactor(stream): decouple async buffer pipeline
