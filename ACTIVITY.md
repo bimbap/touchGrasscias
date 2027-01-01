@@ -1535,3 +1535,4 @@ Continuous telemetry stream.
 2027-01-01T19:15:15+07:00 - feat(config): support dynamic environment variable overrides
 2027-01-01T19:15:59+07:00 - chore(deps): refresh internal module hashes
 2027-01-01T19:17:55+07:00 - chore(release): bump internal patch milestone version
+2027-01-01T19:19:26+07:00 - feat(config): support dynamic environment variable overrides
