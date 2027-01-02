@@ -1558,3 +1558,4 @@ Continuous telemetry stream.
 2027-01-02T09:05:29+07:00 - feat(engine): optimize telemetry heartbeat loop
 2027-01-02T09:05:56+07:00 - style(linter): resolve remaining static analysis hints
 2027-01-02T09:14:53+07:00 - feat(config): support dynamic environment variable overrides
+2027-01-02T09:18:14+07:00 - fix(worker): prevent race condition during teardown
