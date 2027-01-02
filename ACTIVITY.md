@@ -1564,3 +1564,4 @@ Continuous telemetry stream.
 2027-01-02T09:28:55+07:00 - fix(sync): resolve edge race condition during state push
 2027-01-02T18:50:02+07:00 - chore(deps): refresh internal module hashes
 2027-01-02T18:51:39+07:00 - chore(release): bump internal patch milestone version
+2027-01-02T19:04:27+07:00 - feat(config): support dynamic environment variable overrides
