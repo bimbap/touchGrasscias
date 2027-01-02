@@ -1555,3 +1555,4 @@ Continuous telemetry stream.
 2027-01-01T20:25:11+07:00 - ci(workflow): validate scheduled runner pulse
 2027-01-01T20:32:52+07:00 - refactor(stream): decouple async buffer pipeline
 2027-01-01T20:35:58+07:00 - test(coverage): verify cron heartbeat assertion
+2027-01-02T09:05:29+07:00 - feat(engine): optimize telemetry heartbeat loop
